@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@layer theme, base, components, utilities;
+
+@theme {
+  --color-main: #2c3e50;
+  --color-main-dark: #1a252f;
+  --color-second: #1abc9c;
+}
+ @layer components{
+  .row{
+    @apply flex flex-wrap;
+  }
+  .input-style{
+    @apply mb-10 border-b-gray-300 border-b focus:border-b-0 p-2.5 focus:outline-1 focus:outline-second rounded-[5px];
+  }
+ }
+
+:root {
+  --main-color: #2c3e50;
+  --bg-color: #1abc9c;
+  --main-color-dark: #1a252f;
+}
+/* navbar */
+
+.active {
+  background-color: var(--bg-color);
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+ 
+}
+
+/* portoflio */
+
+
+.port-item-layer {
+  background-color: var(--bg-color);
+  opacity: 0;
+  transition: all 0.6s;
+  -webkit-transition: all 0.6s;
+  -moz-transition: all 0.6s;
+  -ms-transition: all 0.6s;
+  -o-transition: all 0.6s;
+}
+.port-item-layer i {
+  font-size: 96px;
+  opacity: 100%;
+}
+.port-item:hover .port-item-layer {
+  opacity: 90%;
+}
+.port-item {
+  cursor: pointer;
+}
+.modal img {
+  width: 40%;
+}
+/* contact */
+
+
+.btn-main {
+  background-color: var(--bg-color);
+  color: white;
+}
+.btn-main:hover {
+  background-color: var(--bg-color);
+  color: white;
+}
